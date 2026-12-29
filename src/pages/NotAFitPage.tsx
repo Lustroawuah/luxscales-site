@@ -2,7 +2,7 @@ import { type FormEvent, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowLeft, Check, House, LoaderCircle } from "lucide-react";
 import { useSeo } from "../hooks/useSeo";
-import { submitToWebhook } from "../lib/webhook";
+import { submitLead } from "../lib/submitLead";
 
 const INPUT_CLASS =
   "w-full rounded-2xl border border-gray-200 bg-gray-50 px-5 py-4 text-base text-gray-900 placeholder-gray-400 focus:border-[#2563eb] focus:ring-2 focus:ring-[#2563eb]/20 focus:outline-none transition-all";
@@ -20,15 +20,15 @@ export default function NotAFitPage() {
     event.preventDefault();
     const form = new FormData(event.currentTarget);
     setStatus("sending");
-    // Same field names as the questionnaire, so Make.com can read them the same way.
-    const sent = await submitToWebhook({
-      role: "Getting Licensed",
-      firstName: String(form.get("name")).trim(),
+    // Routed through the secure lead endpoint like the main form.
+    const sent = await submitLead({
+      name: String(form.get("name")).trim(),
       email: String(form.get("email")).trim(),
       phone: String(form.get("phone")).trim(),
+      agency: "Getting licensed",
+      city: "Not provided",
+      message: "Getting licensed — asked to be kept posted about working together once licensed.",
       source: "LuxScales Not Licensed Yet",
-      submittedAt: new Date().toISOString(),
-      timezone: Intl.DateTimeFormat().resolvedOptions().timeZone || "Unknown",
     });
     setStatus(sent ? "sent" : "failed");
   };

@@ -11,6 +11,7 @@ import OneAd from "../components/remix/OneAd";
 import Process from "../components/remix/Process";
 import Guarantee from "../components/remix/Guarantee";
 import Faq from "../components/remix/Faq";
+import BlogGuides from "../components/remix/BlogGuides";
 import Footer from "../components/remix/Footer";
 import ContactModal from "../components/remix/ContactModal";
 import { useSeo } from "../hooks/useSeo";
@@ -60,6 +61,7 @@ export default function HomePage() {
         <Process />
         <Guarantee />
         <Faq onContact={openContact} />
+        <BlogGuides />
 
         <section className="px-3 pb-3 sm:px-5 sm:pb-5">
           <div className="relative overflow-hidden rounded-[30px] bg-[#172554] px-6 py-20 text-[#f8fafc] sm:px-12 lg:px-20 lg:py-28">

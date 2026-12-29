@@ -27,7 +27,7 @@ export interface BlogPost {
 export const blogPosts: BlogPost[] = [
   {
     slug: "us-housing-market-2026",
-    title: "US Housing Market 2026: Prices, Mortgage Rates and What Realtors Should Do Next",
+    title: "US Housing Market 2026: Prices, Rates & the Realtor Playbook",
     metaDescription:
       "The US housing market in 2026: mortgage rates near 6–6.5%, prices forecast to rise 1–4%, inventory improving and regional winners emerging. A data-led guide for realtors.",
     excerpt:
@@ -116,7 +116,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "canada-housing-market-2026",
-    title: "Canada Housing Market 2026: CREA Forecast, Prices by Province and Agent Playbook",
+    title: "Canada Housing Market 2026: CREA Forecast & Prices",
     metaDescription:
       "Canada's 2026 housing market: CREA forecasts 444,530 sales and a national average price of C$681,681 (+0.2%), with Ontario down 3% and buyer-market conditions emerging. Full breakdown.",
     excerpt:
@@ -200,7 +200,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "europe-housing-market-2026",
-    title: "Europe Housing Market 2026: Prices, Hotspots and Dead Zones Agents Must Know",
+    title: "Europe Housing Market 2026: Prices, Hotspots & Dead Zones",
     metaDescription:
       "Europe's housing market in 2026: EU prices +4.7%, Portugal +16.5%, Spain +12.1%, France −0.8%. Plus the UK's north–south divide. Country data and the agent playbook.",
     excerpt:
@@ -284,7 +284,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "dubai-real-estate-market-2026",
-    title: "Dubai Real Estate Market 2026: Record Years, Off-Plan Boom and What Agents Do Now",
+    title: "Dubai Real Estate Market 2026: Record Boom & Agent Guide",
     metaDescription:
       "Dubai real estate hit records in 2025 (AED 682B sales) and Q1 2026 (AED 252B transactions). Off-plan ≈65–70% of deals. Full data plus the agent playbook for launches that sell.",
     excerpt:
@@ -368,7 +368,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "africa-real-estate-market-2026",
-    title: "Africa Real Estate Market 2026: $17.6T, Fastest Growth in the World — Guide for Agents",
+    title: "Africa Real Estate Market 2026: Fastest Growth Guide",
     metaDescription:
       "Africa's real estate market is worth ~$17.6 trillion and growing 5.6% a year — twice the global pace. Nigeria, Kenya, Ghana & South Africa data, diaspora demand and the agent playbook.",
     excerpt:
@@ -453,7 +453,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "meta-ads-cost-per-lead-realtors-2026",
-    title: "Meta Ads Cost Per Lead for Realtors in 2026: Benchmarks, Budgets and the Real Math",
+    title: "Meta Ads Cost Per Lead for Realtors (2026 Benchmarks)",
     metaDescription:
       "Real estate Meta lead ads cost a median $16.61 per lead (WordStream/LocaliQ 2025 benchmarks) vs $102.51 on Google. See the budget math, lead-to-close reality check and how to judge ROI.",
     excerpt:
@@ -537,7 +537,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "speed-to-lead-real-estate",
-    title: "Speed-to-Lead: Why Responding in Under 60 Seconds Wins More Real Estate Clients",
+    title: "Speed-to-Lead in Real Estate: Win Clients in 60 Seconds",
     metaDescription:
       "Research shows contacting a lead in 5 minutes vs 30 makes qualification 21× more likely (MIT/InsideSales; HBR). What it means for realtors — and how AI confirmation under 60 seconds changes the game.",
     excerpt:

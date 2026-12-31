@@ -28,7 +28,7 @@ export const blogPosts: BlogPost[] = [
   {
     "slug": "real-estate-lead-generation-guide",
     "title": "Real Estate Lead Generation: The Complete 2027 Guide for Realtors",
-    "metaDescription": "How realtors generate qualified buyer & seller leads in 2027: Meta ads costs, speed-to-lead, qualification, follow-up systems and the math that makes it profitable.",
+    "metaDescription": "How realtors generate buyer & seller leads in 2027: Meta ads costs, speed-to-lead, qualification, follow-up and the math behind profitable pipelines.",
     "excerpt": "What a qualified lead really is, what Meta ads cost in 2027, the 5-minute rule, and the follow-up system that turns clicks into signed clients.",
     "category": "Lead Generation",
     "region": "United States",
@@ -205,7 +205,7 @@ export const blogPosts: BlogPost[] = [
     slug: "us-housing-market-2026",
     title: "US Housing Market 2026: Prices, Rates & the Realtor Playbook",
     metaDescription:
-      "The US housing market in 2026: mortgage rates near 6–6.5%, prices forecast to rise 1–4%, inventory improving and regional winners emerging. A data-led guide for realtors.",
+      "The US housing market in 2026: mortgage rates near 6–6.5%, prices forecast to rise 1–4% and inventory improving. A data-led guide for realtors.",
     excerpt:
       "Rates stuck above 6%, prices edging up, inventory finally improving — but wildly different stories by region. Here is what the 2026 data says, and how realtors win in it.",
     category: "Market Research",
@@ -294,7 +294,7 @@ export const blogPosts: BlogPost[] = [
     slug: "canada-housing-market-2026",
     title: "Canada Housing Market 2026: CREA Forecast & Prices",
     metaDescription:
-      "Canada's 2026 housing market: CREA forecasts 444,530 sales and a national average price of C$681,681 (+0.2%), with Ontario down 3% and buyer-market conditions emerging. Full breakdown.",
+      "Canada's 2026 housing market: CREA forecasts 444,530 sales at a C$681,681 average price. Full provincial breakdown and agent playbook.",
     excerpt:
       "CREA cut its 2026 sales forecast as borrowing costs climbed again, pushing Canada toward buyer's-market territory. Here's the province-by-province picture — and where agents should fish.",
     category: "Market Research",
@@ -378,7 +378,7 @@ export const blogPosts: BlogPost[] = [
     slug: "europe-housing-market-2026",
     title: "Europe Housing Market 2026: Prices, Hotspots & Dead Zones",
     metaDescription:
-      "Europe's housing market in 2026: EU prices +4.7%, Portugal +16.5%, Spain +12.1%, France −0.8%. Plus the UK's north–south divide. Country data and the agent playbook.",
+      "Europe's housing market in 2026: EU prices +4.7%, Portugal +16.5%, Spain +12.1%, France −0.8%, plus the UK divide. Data and agent playbook.",
     excerpt:
       "Europe in 2026 is not one housing market — it's thirty. Southern hotspots are surging double-digits while Finland and France shrink. Here is the country map, and how country-specific funnels win.",
     category: "Market Research",
@@ -462,7 +462,7 @@ export const blogPosts: BlogPost[] = [
     slug: "dubai-real-estate-market-2026",
     title: "Dubai Real Estate Market 2026: Record Boom & Agent Guide",
     metaDescription:
-      "Dubai real estate hit records in 2025 (AED 682B sales) and Q1 2026 (AED 252B transactions). Off-plan ≈65–70% of deals. Full data plus the agent playbook for launches that sell.",
+      "Dubai real estate broke records in 2025 (AED 682B sales) with off-plan at ~65–70% of deals. Full data plus the agent playbook for launches.",
     excerpt:
       "Dubai closed 2025 at all-time records and opened 2026 hotter still — then cooled mid-year. Where the momentum really lives now: off-plan launches, JVC/Dubai South, and AED 500K–3M investor stock.",
     category: "Market Research",
@@ -546,7 +546,7 @@ export const blogPosts: BlogPost[] = [
     slug: "africa-real-estate-market-2026",
     title: "Africa Real Estate Market 2026: Fastest Growth Guide",
     metaDescription:
-      "Africa's real estate market is worth ~$17.6 trillion and growing 5.6% a year — twice the global pace. Nigeria, Kenya, Ghana & South Africa data, diaspora demand and the agent playbook.",
+      "Africa's real estate market is worth ~$17.6 trillion, growing 5.6% a year. Nigeria, Kenya, Ghana & South Africa data and the agent playbook.",
     excerpt:
       "Africa is the world's fastest-growing property market: $17.6 trillion, +5.6%/yr, a 51-million-unit housing deficit and $96B in remittances funding purchases. The broker's guide to Lagos, Nairobi, Accra and Cape Town.",
     category: "Market Research",
@@ -631,7 +631,7 @@ export const blogPosts: BlogPost[] = [
     slug: "meta-ads-cost-per-lead-realtors-2026",
     title: "Meta Ads Cost Per Lead for Realtors (2026 Benchmarks)",
     metaDescription:
-      "Real estate Meta lead ads cost a median $16.61 per lead (WordStream/LocaliQ 2025 benchmarks) vs $102.51 on Google. See the budget math, lead-to-close reality check and how to judge ROI.",
+      "Real estate Meta lead ads cost a median $16.61 per lead vs $102.51 on Google (2025 benchmarks). Budget math and how to judge ROI.",
     excerpt:
       "At a median $16.61 per lead, Meta is the cheapest serious lead channel a realtor can buy — if your follow-up converts. Benchmarks, budget math, and the cost-per-customer framework that actually matters.",
     category: "Lead Generation",
@@ -715,7 +715,7 @@ export const blogPosts: BlogPost[] = [
     slug: "speed-to-lead-real-estate",
     title: "Speed-to-Lead in Real Estate: Win Clients in 60 Seconds",
     metaDescription:
-      "Research shows contacting a lead in 5 minutes vs 30 makes qualification 21× more likely (MIT/InsideSales; HBR). What it means for realtors — and how AI confirmation under 60 seconds changes the game.",
+      "Contacting a lead in 5 minutes makes qualification 21× more likely (MIT/InsideSales). What it means for realtors — and the sub-60-second fix.",
     excerpt:
       "The famous lead-response research is blunt: wait 30 minutes and your odds collapse. Here is what the studies actually found, where the myths creep in, and how sub-60-second AI confirmation fits.",
     category: "Lead Generation",

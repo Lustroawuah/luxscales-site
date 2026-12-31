@@ -30,7 +30,7 @@ export default function HomePage() {
   useSeo({
     title: "",
     description:
-      "LuxScales helps realtors acquire qualified clients every month using Meta ads, qualification funnels, AI confirmation, and CRM pipelines. Book a free strategy call today.",
+      "LuxScales helps realtors win qualified clients with Meta ads, qualification funnels, AI follow-up and CRM pipelines. Book a call.",
     path: "/",
   });
 

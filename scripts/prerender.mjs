@@ -8,6 +8,13 @@ const serverDir = path.join(root, "dist-server");
 const serverEntry = path.join(serverDir, "prerender.js");
 const SITE_URL = "https://luxscalesmarketing.com";
 
+// Netlify serves prerendered directory pages at the trailing-slash URL
+// (e.g. /blog/post/ returns 200, /blog/post 301-redirects there), so all
+// canonical/og/sitemap URLs must use the trailing-slash form to match.
+function urlFor(p) {
+  return `${SITE_URL}${p.endsWith("/") ? p : p + "/"}`;
+}
+
 function escapeAttr(value) {
   return String(value)
     .replace(/&/g, "&amp;")
@@ -32,7 +39,7 @@ function upsertMeta(html, attribute, key, content) {
 }
 
 function setCanonical(html, path) {
-  const href = `${SITE_URL}${path}`;
+  const href = urlFor(path);
   const tag = `<link rel="canonical" href="${escapeAttr(href)}" />`;
   if (/<link\s+[^>]*rel="canonical"[^>]*>/i.test(html)) {
     return html.replace(/<link\s+[^>]*rel="canonical"[^>]*>/i, tag);
@@ -41,7 +48,7 @@ function setCanonical(html, path) {
 }
 
 function applySeo(html, route) {
-  const url = `${SITE_URL}${route.path}`;
+  const url = urlFor(route.path);
   html = setTitle(html, route.title);
   html = upsertMeta(html, "name", "description", route.description);
   html = upsertMeta(html, "name", "robots", "index, follow");

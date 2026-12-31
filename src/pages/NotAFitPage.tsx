@@ -35,6 +35,7 @@ export default function NotAFitPage() {
   return (
     <div className="min-h-screen bg-[#ffffff] flex flex-col">
       <header className="sticky top-0 z-40 bg-white/80 backdrop-blur-md border-b border-gray-100">
+      <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-[#0f172a] focus:px-4 focus:py-2 focus:text-sm focus:font-bold focus:text-white">Skip to main content</a>
         <div className="max-w-3xl mx-auto px-5 lg:px-8 h-16 flex items-center justify-between">
           <Link
             to="/"
@@ -48,7 +49,7 @@ export default function NotAFitPage() {
           </Link>
         </div>
       </header>
-      <main className="flex-1 flex items-center justify-center px-5 lg:px-8 py-12">
+      <main id="main-content" className="flex-1 flex items-center justify-center px-5 lg:px-8 py-12">
         <div className="w-full max-w-xl text-center">
           <div className="flex justify-center mb-6">
             <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br from-[#2563eb] to-[#1e3a8a] shadow-glow">

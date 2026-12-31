@@ -54,6 +54,7 @@ export default function BlogPostPage() {
 
   useSeo({
     title: post ? post.title : "Article not found",
+    titleSuffix: false,
     description: post?.metaDescription ?? "",
     path: post ? `/blog/${post.slug}` : "/blog",
   });

@@ -44,6 +44,7 @@ export default function BookPage() {
   return (
     <div className="min-h-screen bg-[#f8fafc] text-[#0f172a]">
       <header className="sticky top-0 z-40 border-b border-black/10 bg-[#f8fafc]/90 backdrop-blur-xl">
+      <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-[#0f172a] focus:px-4 focus:py-2 focus:text-sm focus:font-bold focus:text-white">Skip to main content</a>
         <div className="mx-auto flex h-[76px] max-w-6xl items-center justify-between px-5 sm:px-8">
           <button
             onClick={() => navigate("/")}

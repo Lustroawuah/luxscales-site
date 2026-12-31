@@ -5,15 +5,17 @@ interface SeoOptions {
   description: string;
   path: string;
   noindex?: boolean;
+  /** When false, use `title` verbatim (no " | LuxScales" suffix). */
+  titleSuffix?: boolean;
 }
 
 const SITE_URL = "https://luxscalesmarketing.com";
 
 const DEFAULT_TITLE =
-  "LuxScales | Qualified Client Acquisition for Realtors — Meta Ads, Funnels & CRM Automation";
+  "LuxScales | Client Acquisition for Realtors | Meta Ads & Funnels";
 
 const DEFAULT_DESCRIPTION =
-  "LuxScales helps realtors acquire qualified clients every month using Meta ads, conversion funnels, CRM setup, and follow-up automation. Book a free strategy call today.";
+  "LuxScales helps realtors win qualified clients with Meta ads, qualification funnels, AI follow-up and CRM pipelines. Book a call.";
 
 function setMeta(key: string, content: string, attribute: "name" | "property" = "name") {
   let tag = document.querySelector(`meta[${attribute}="${key}"]`);
@@ -35,10 +37,10 @@ function setCanonical(href: string) {
   link.setAttribute("href", href);
 }
 
-export function useSeo({ title, description, path, noindex = false }: SeoOptions) {
+export function useSeo({ title, description, path, noindex = false, titleSuffix = true }: SeoOptions) {
   useEffect(() => {
-    const fullTitle = title ? `${title} | LuxScales Agency` : DEFAULT_TITLE;
-    const url = `${SITE_URL}${path}`;
+    const fullTitle = title ? (titleSuffix ? `${title} | LuxScales` : title) : DEFAULT_TITLE;
+    const url = `${SITE_URL}${path.endsWith("/") ? path : `${path}/`}`;
     document.title = fullTitle;
     setMeta("description", description);
     setMeta("robots", noindex ? "noindex, follow" : "index, follow");

@@ -12,7 +12,7 @@ const UPDATED = "December 23, 2026";
 
 export const privacyPolicy: LegalDocument = {
   title: "Privacy Policy",
-  description: "How LuxScales collects, uses and protects your information.",
+  description: "How LuxScales collects, uses, shares and protects your information, your rights, and how to contact us about privacy.",
   path: "/privacy",
   updated: UPDATED,
   intro:
@@ -103,7 +103,7 @@ export const privacyPolicy: LegalDocument = {
 
 export const termsOfService: LegalDocument = {
   title: "Terms of Service",
-  description: "The terms for using the LuxScales website and booking a strategy call.",
+  description: "The terms governing use of the LuxScales website, booking a strategy call, and our lead-generation services.",
   path: "/terms",
   updated: UPDATED,
   intro:

@@ -13,6 +13,8 @@ const BlogPostPage = lazy(() => import("./pages/BlogPostPage"));
 const BookPage = lazy(() => import("./pages/BookPage"));
 const LegalPage = lazy(() => import("./pages/LegalPage"));
 const NotAFitPage = lazy(() => import("./pages/NotAFitPage"));
+const AboutPage = lazy(() => import("./pages/AboutPage"));
+const NotFoundPage = lazy(() => import("./pages/NotFoundPage"));
 
 function RouteFallback() {
   return (
@@ -36,10 +38,12 @@ createRoot(document.getElementById("root")!).render(
           <Route path="/qualify" element={<Navigate to="/book" replace />} />
           <Route path="/book" element={<BookPage />} />
           <Route path="/not-a-fit" element={<NotAFitPage />} />
+          <Route path="/about" element={<AboutPage />} />
           <Route path="/blog" element={<BlogPage />} />
           <Route path="/blog/:slug" element={<BlogPostPage />} />
           <Route path="/privacy" element={<LegalPage document={privacyPolicy} />} />
           <Route path="/terms" element={<LegalPage document={termsOfService} />} />
+          <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </Suspense>
     </BrowserRouter>

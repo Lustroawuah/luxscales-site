@@ -4,6 +4,7 @@ import BlogPage from "./pages/BlogPage";
 import BlogPostPage from "./pages/BlogPostPage";
 import HomePage from "./pages/HomePage";
 import LegalPage from "./pages/LegalPage";
+import AboutPage from "./pages/AboutPage";
 import { blogPosts } from "./data/blog";
 import { privacyPolicy, termsOfService } from "./data/legal";
 
@@ -21,7 +22,7 @@ export interface PrerenderRoute {
 const SITE_URL = "https://luxscalesmarketing.com";
 
 const HOME_TITLE =
-  "LuxScales | Qualified Client Acquisition for Realtors — Meta Ads, Funnels & CRM Automation";
+  "LuxScales | Client Acquisition for Realtors | Meta Ads & Funnels";
 
 export function getPrerenderRoutes(): PrerenderRoute[] {
   const routes: PrerenderRoute[] = [
@@ -29,30 +30,38 @@ export function getPrerenderRoutes(): PrerenderRoute[] {
       path: "/",
       title: HOME_TITLE,
       description:
-        "LuxScales helps realtors acquire qualified clients every month using Meta ads, qualification funnels, AI confirmation, and CRM pipelines. Book a free strategy call today.",
-      image: `${SITE_URL}/images/hero-house.jpg`,
+        "LuxScales helps realtors win qualified clients with Meta ads, qualification funnels, AI follow-up and CRM pipelines. Book a call.",
+      image: `${SITE_URL}/images/og-share.jpg`,
       type: "website",
     },
     {
       path: "/blog",
-      title: "Real Estate Market Research & Lead Generation Blog | LuxScales Agency",
+      title: "Real Estate Markets & Lead Generation Blog | LuxScales",
       description:
-        "Data-led housing market research for the US, Canada, Europe, Dubai and Africa — plus Meta ads benchmarks and lead-generation playbooks for realtors. From LuxScales.",
-      image: `${SITE_URL}/images/neighborhood.webp`,
+        "Housing market research for the US, Canada, Europe, Dubai and Africa — plus Meta ads benchmarks and lead-generation playbooks for realtors.",
+      image: `${SITE_URL}/images/og-share.jpg`,
       type: "website",
     },
     {
       path: "/privacy",
-      title: `${privacyPolicy.title} | LuxScales Agency`,
+      title: `${privacyPolicy.title} | LuxScales`,
       description: privacyPolicy.description,
-      image: `${SITE_URL}/images/hero-house.jpg`,
+      image: `${SITE_URL}/images/og-share.jpg`,
       type: "website",
     },
     {
       path: "/terms",
-      title: `${termsOfService.title} | LuxScales Agency`,
+      title: `${termsOfService.title} | LuxScales`,
       description: termsOfService.description,
-      image: `${SITE_URL}/images/hero-house.jpg`,
+      image: `${SITE_URL}/images/og-share.jpg`,
+      type: "website",
+    },
+    {
+      path: "/about",
+      title: "About | LuxScales",
+      description:
+        "LuxScales builds Meta ads, qualification funnels and AI follow-up systems that deliver qualified buyer & seller leads to realtors. Flat $1,000/mo, $0 setup.",
+      image: `${SITE_URL}/images/og-share.jpg`,
       type: "website",
     },
   ];
@@ -60,7 +69,7 @@ export function getPrerenderRoutes(): PrerenderRoute[] {
   for (const post of blogPosts) {
     routes.push({
       path: `/blog/${post.slug}`,
-      title: `${post.title} | LuxScales Agency`,
+      title: post.title,
       description: post.metaDescription,
       image: `${SITE_URL}${post.image}`,
       type: "article",
@@ -80,6 +89,7 @@ export function renderRoute(path: string): string {
         <Route path="/" element={<HomePage />} />
         <Route path="/blog" element={<BlogPage />} />
         <Route path="/blog/:slug" element={<BlogPostPage />} />
+        <Route path="/about" element={<AboutPage />} />
         <Route path="/privacy" element={<LegalPage document={privacyPolicy} />} />
         <Route path="/terms" element={<LegalPage document={termsOfService} />} />
       </Routes>

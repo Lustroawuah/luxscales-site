@@ -6,7 +6,7 @@ import { ArrowUpRight, Mail, Phone } from "lucide-react";
 const socials = [
   { label: "IG", href: "https://www.instagram.com/luxscales.leads/", aria: "LuxScales on Instagram" },
   { label: "FB", href: "https://www.facebook.com/profile.php?id=61584496462101", aria: "LuxScales on Facebook" },
-  { label: "IN", href: "https://www.linkedin.com/company/luxscales-marketign/?viewAsMember=true", aria: "LuxScales on LinkedIn" },
+  { label: "IN", href: "https://www.linkedin.com/company/luxscales-marketign/", aria: "LuxScales on LinkedIn" },
 ];
 
 export default function Footer() {

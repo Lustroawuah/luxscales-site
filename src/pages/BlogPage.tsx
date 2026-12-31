@@ -15,9 +15,9 @@ export default function BlogPage() {
   const openContact = () => setContactOpen(true);
 
   useSeo({
-    title: "Real Estate Market Research & Lead Generation Blog",
+    title: "Real Estate Markets & Lead Generation Blog",
     description:
-      "Data-led housing market research for the US, Canada, Europe, Dubai and Africa — plus Meta ads benchmarks and lead-generation playbooks for realtors. From LuxScales.",
+      "Housing market research for the US, Canada, Europe, Dubai and Africa — plus Meta ads benchmarks and lead-generation playbooks for realtors.",
     path: "/blog",
   });
 
@@ -67,6 +67,8 @@ export default function BlogPage() {
               lead-generation economics behind filling your pipeline in each one.
             </p>
           </Reveal>
+
+          <h2 className="sr-only">Featured article and latest guides</h2>
 
           {/* Featured post */}
           <Reveal delay={120} className="mt-14">

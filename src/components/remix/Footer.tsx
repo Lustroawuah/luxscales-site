@@ -26,6 +26,7 @@ export default function Footer({ onContact }: { onContact: () => void }) {
               <a href="#process" className="hover:text-[#2563eb]">Process</a>
               <a href="#faq" className="hover:text-[#2563eb]">FAQ</a>
               <Link to="/blog" className="hover:text-[#2563eb]">Blog</Link>
+              <Link to="/about" className="hover:text-[#2563eb]">About</Link>
             </div>
           </div>
           <div>
@@ -38,7 +39,7 @@ export default function Footer({ onContact }: { onContact: () => void }) {
               <a href="https://www.facebook.com/profile.php?id=61584496462101" target="_blank" rel="noreferrer" aria-label="Facebook" className="flex items-center gap-2 hover:text-[#2563eb]">
                 <Facebook size={14} /> Facebook
               </a>
-              <a href="https://www.linkedin.com/company/luxscales-marketign/?viewAsMember=true" target="_blank" rel="noreferrer" aria-label="LinkedIn" className="flex items-center gap-2 hover:text-[#2563eb]">
+              <a href="https://www.linkedin.com/company/luxscales-marketign/" target="_blank" rel="noreferrer" aria-label="LinkedIn" className="flex items-center gap-2 hover:text-[#2563eb]">
                 <Linkedin size={14} /> LinkedIn
               </a>
               <a href="tel:+233543039695" className="hover:text-[#2563eb]">+233 54 303 9695</a>
@@ -55,7 +56,11 @@ export default function Footer({ onContact }: { onContact: () => void }) {
           </div>
         </div>
         <div className="flex flex-col justify-between gap-3 pt-6 text-[10px] text-black/40 sm:flex-row">
-          <p>© {new Date().getFullYear()} LuxScales. All rights reserved.</p>
+          <p className="flex flex-wrap items-center gap-x-4 gap-y-1">
+            <span>© {new Date().getFullYear()} LuxScales. All rights reserved.</span>
+            <Link to="/privacy" className="hover:text-[#2563eb]">Privacy Policy</Link>
+            <Link to="/terms" className="hover:text-[#2563eb]">Terms of Service</Link>
+          </p>
           <p>Built for the business of real estate.</p>
         </div>
         <p className="pt-3 text-[10px] leading-relaxed text-black/35">

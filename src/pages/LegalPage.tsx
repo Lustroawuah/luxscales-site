@@ -8,6 +8,7 @@ export default function LegalPage({ document }: { document: LegalDocument }) {
   return (
     <div className="min-h-screen bg-[#ffffff]">
       <header className="sticky top-0 z-40 bg-white/80 backdrop-blur-md border-b border-gray-100">
+      <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-[#0f172a] focus:px-4 focus:py-2 focus:text-sm focus:font-bold focus:text-white">Skip to main content</a>
         <div className="max-w-3xl mx-auto px-5 lg:px-8 h-16 flex items-center justify-between">
           <Link
             to="/"

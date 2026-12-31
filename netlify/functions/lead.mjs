@@ -48,6 +48,10 @@ function clean(v, max) {
 // Sheets treats values starting with =, +, -, or @ as formulas (e.g. "+1 ..."
 // phone numbers become #ERROR!). Prefix those with an apostrophe (Sheets'
 // text marker) so every cell is stored as plain text.
+function cleanLine(v, max) {
+  return clean(v, max).replace(/[\r\n]+/g, " ").trim();
+}
+
 function sheetSafe(v) {
   return typeof v === "string" && /^[=+\-@]/.test(v) ? "'" + v : v;
 }
@@ -149,12 +153,12 @@ export const handler = async (event) => {
   if (clean(data.company_website, 200)) return json(200, { ok: true });
 
   const lead = {
-    name: clean(data.name, MAX.name),
-    email: clean(data.email, MAX.email).toLowerCase(),
+    name: cleanLine(data.name, MAX.name),
+    email: cleanLine(data.email, MAX.email).toLowerCase(),
     phone: clean(data.phone, MAX.phone),
-    agency: clean(data.agency, MAX.agency),
-    city: clean(data.city, MAX.city),
-    budget: clean(data.budget, MAX.budget),
+    agency: cleanLine(data.agency, MAX.agency),
+    city: cleanLine(data.city, MAX.city),
+    budget: cleanLine(data.budget, MAX.budget),
     message: clean(data.message, MAX.message),
     source: clean(data.source, 80) || "LuxScales Website",
     submittedAt: clean(data.submittedAt, 40) || new Date().toISOString(),

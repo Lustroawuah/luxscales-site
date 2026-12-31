@@ -472,10 +472,10 @@ body {
 
 /* — Remix (uploaded reference design) utilities, recolored to LuxScales palette — */
 .font-display { font-family: 'Playfair Display', Georgia, serif; }
-.section-label { display: flex; align-items: center; gap: 10px; font-size: 10px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(15,23,42,0.55); }
+.section-label { display: flex; align-items: center; gap: 10px; font-size: 10px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(15,23,42,0.72); }
 .section-label > span { display: inline-block; width: 24px; height: 1px; background: currentColor; }
-.footer-heading { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(15,23,42,0.4); }
-.field-label { display: block; margin-bottom: 8px; font-size: 10px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(15,23,42,0.55); }
+.footer-heading { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(15,23,42,0.62); }
+.field-label { display: block; margin-bottom: 8px; font-size: 10px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(15,23,42,0.72); }
 .field-input { width: 100%; border: 1px solid rgba(15,23,42,0.15); border-radius: 12px; background: rgba(255,255,255,0.55); padding: 12px 14px; font-family: inherit; font-size: 13px; color: #0f172a; outline: none; transition: border-color 180ms ease, box-shadow 180ms ease, background 180ms ease; }
 .field-input:focus { border-color: #2563eb; background: #fff; box-shadow: 0 0 0 3px rgba(37,99,235,0.15); }
 .field-input::placeholder { color: rgba(15,23,42,0.32); }

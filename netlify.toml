@@ -2,6 +2,13 @@
   command = "npm run build"
   publish = "dist"
 
+# Serve the security policy at the RFC 9116 path (GitHub web uploads skip
+# dot-folders, so the file itself lives at /security.txt and is rewritten here).
+[[redirects]]
+  from = "/.well-known/security.txt"
+  to = "/security.txt"
+  status = 200
+
 [[redirects]]
   from = "/*"
   to = "/index.html"

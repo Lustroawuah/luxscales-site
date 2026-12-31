@@ -26,6 +26,182 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    "slug": "real-estate-lead-generation-guide",
+    "title": "Real Estate Lead Generation: The Complete 2027 Guide for Realtors",
+    "metaDescription": "How realtors generate qualified buyer & seller leads in 2027: Meta ads costs, speed-to-lead, qualification, follow-up systems and the math that makes it profitable.",
+    "excerpt": "What a qualified lead really is, what Meta ads cost in 2027, the 5-minute rule, and the follow-up system that turns clicks into signed clients.",
+    "category": "Lead Generation",
+    "region": "United States",
+    "image": "/images/seller-home.webp",
+    "imageAlt": "A single-family home for sale in a quiet residential neighborhood",
+    "datePublished": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "intro": [
+      "Most realtors don't have a lead problem. They have a lead quality problem.",
+      "Cheap shared leads that three other agents received at the same time. Portal inquiries that turn out to be renters, looky-loos, or people who submitted the form six weeks ago. Evenings spent chasing contacts who were never ready to move.",
+      "This guide is the complete system we build for licensed realtors and their teams: how qualified leads are actually generated in 2027, what they cost, the follow-up math that decides whether ads make money, and the mistakes that quietly burn budgets."
+    ],
+    "keyStats": [
+      {
+        "value": "$16.61",
+        "label": "Median Meta cost per lead for real estate (2025 benchmarks)"
+      },
+      {
+        "value": "5 min",
+        "label": "Response window that makes contact up to 100x more likely"
+      },
+      {
+        "value": "$833",
+        "label": "Ad spend per client on a healthy $1,500/mo starter funnel"
+      },
+      {
+        "value": "15",
+        "label": "Qualified leads guaranteed in 30 days on the LuxScales starter"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What \"qualified\" actually means",
+        "paragraphs": [
+          "A lead is not a name and a phone number. A qualified lead has four things:",
+          "Everything in this guide is about producing those four — not maximizing raw form fills."
+        ],
+        "bullets": [
+          "**Intent** — they want to buy or sell, not just browse.",
+          "**Timeline** — a move window you can plan around: this season, next quarter.",
+          "**Fit** — location, price range and property type match what you sell.",
+          "**Verified contact** — a real email and phone number, confirmed working."
+        ]
+      },
+      {
+        "heading": "The five lead channels, honestly compared",
+        "paragraphs": [
+          "The takeaway isn't \"Meta ads for everyone.\" It's that the channel where you own the funnel, the data and the follow-up speed is the one you can scale predictably. Referrals remain your highest-converting source — ads are how you top up the pipeline on purpose, instead of hoping the phone rings."
+        ],
+        "bullets": [
+          "**Meta ads to your own funnel** — median ~$16.61 per lead across real estate (WordStream/LocaliQ benchmarks). High quality because you choose the offer, audience and questions. You own the ad account, CRM and data.",
+          "**Portals (Zillow, Realtor.com)** — pay-per-lead, often shared with competing agents. Mixed quality, and the portal owns the relationship.",
+          "**Referrals & sphere** — near-zero media cost and the highest close rates. You own the relationship, but volume depends on the size of your network.",
+          "**Open houses & events** — warm leads and local presence, but time-heavy and limited in scale.",
+          "**SEO & content** — slow to build, compounding once ranking. High intent, owned fully — but measured in months, not days."
+        ]
+      },
+      {
+        "heading": "What Meta leads actually cost (the real math)",
+        "paragraphs": [
+          "Cost per lead is only the middle of the story. What matters is cost per client. Start with a **$1,500 monthly ad budget** (a sensible starter). At **$25 per lead**, that buys **60 leads**. If **15% book an appointment**, that's **9 appointments**; if **20% of those become clients**, it's **1.8 clients** — roughly **$833 in ad spend per client**.",
+          "Against a typical commission, that math works — if booking and follow-up are tight. Judge campaigns on cost per signed client, never on cost per lead alone. Our [Meta ads cost per lead benchmarks](https://luxscalesmarketing.com/blog/meta-ads-cost-per-lead-realtors-2026) break down the numbers by budget level.",
+          "Two compliance notes that matter: housing ads run under Meta's Special Ad Category, and targeting must stay fair-housing compliant. Build campaigns accordingly from day one."
+        ]
+      },
+      {
+        "heading": "Speed-to-lead: the 5-minute rule",
+        "paragraphs": [
+          "The most replicated finding in sales research: responding within **5 minutes** makes contact odds up to **100x higher** than waiting 30 minutes. In real estate, where the portal lead is simultaneously reaching out to two other agents, speed is the whole ballgame.",
+          "You don't need an assistant refreshing a phone. The system makes the first touch instantly:"
+        ],
+        "bullets": [
+          "**Instant confirmation** — form submission triggers an immediate confirmation by email and AI assistant.",
+          "**Full context attached** — every answer the lead gave travels with their record.",
+          "**Direct booking** — qualified leads book straight onto your calendar. No phone tag.",
+          "**Nurture, don't drop** — anyone not ready yet enters a follow-up sequence instead of vanishing."
+        ]
+      },
+      {
+        "heading": "Qualification without friction",
+        "paragraphs": [
+          "Here is the tension: ask too little and you waste calls on looky-loos; ask too much and people abandon the form. What works in 2027:"
+        ],
+        "bullets": [
+          "**Short form, high intent** — name, email, phone, city, budget range and one free-text line. Under 60 seconds to complete.",
+          "**Straight to booking** — qualified submitters go directly to a scheduler with their answers pre-filled. No \"someone will call you\" black hole.",
+          "**Disqualify politely** — budget or licensing mismatches route to helpful resources instead of burning your calendar."
+        ]
+      },
+      {
+        "heading": "Follow-up: where most pipelines leak",
+        "paragraphs": [
+          "Most unconverted leads aren't dead — they're badly timed. A seller who isn't ready this month is a listing in Q3, but only if they're still hearing from you. A simple, effective cadence:"
+        ],
+        "bullets": [
+          "**Day 0** — instant confirmation plus a booking opportunity.",
+          "**Days 1–3** — value follow-up: relevant listings or a market answer to their actual question.",
+          "**Days 4–14** — helpful check-ins with new listings matching their criteria.",
+          "**Ongoing** — a monthly market update until they transact or opt out."
+        ]
+      },
+      {
+        "heading": "The five numbers to track weekly",
+        "paragraphs": [
+          "If cost per client is below roughly a third of your average commission, you have room to grow spend. If it's above, fix follow-up and qualification before touching budgets."
+        ],
+        "bullets": [
+          "**Cost per lead** — what a conversation costs.",
+          "**Booking rate** — leads to appointments (healthy: 10–20%).",
+          "**Cost per appointment** — cost per lead divided by booking rate.",
+          "**Close rate** — appointments to signed clients (healthy: 15–25%).",
+          "**Cost per client** — the only number that decides whether to scale."
+        ]
+      },
+      {
+        "heading": "Mistakes that burn real-estate ad budgets",
+        "paragraphs": [],
+        "bullets": [
+          "**Buying shared leads** and racing competitors to the same phone number.",
+          "**Slow follow-up** — paying for instant intent, then responding tomorrow.",
+          "**Judging by CPL** — a $9 lead who never books is more expensive than a $40 lead who signs.",
+          "**No routing** — every inquiry lands in a generic inbox nobody owns.",
+          "**No tracking to outcome** — never learning which ads produced signed clients, so budget follows vanity metrics."
+        ]
+      },
+      {
+        "heading": "How LuxScales builds this system",
+        "paragraphs": [
+          "This is the exact pipeline we install: Meta ads with one offer to one audience, a short qualification form, instant AI confirmation and follow-up, direct calendar booking, and CRM tracking from first click to signed client.",
+          "Management is a flat $1,000/month with $0 setup, month-to-month, and a guarantee of at least 15 qualified leads in 30 days on a $1,500/month starter ad budget — or we keep working free. You can [see the full system](https://luxscalesmarketing.com/#system) or run your own numbers in the [ROI calculator](https://luxscalesmarketing.com/#numbers) before booking a call."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much does a real estate lead cost in 2027?",
+        "answer": "Median Meta CPL sits around $16.61, but real campaigns land between $15–$35 depending on market, offer and creative. Cost per client — not per lead — is the metric that decides profitability."
+      },
+      {
+        "question": "What is the best lead generation channel for realtors?",
+        "answer": "Referrals convert best; Meta ads to your own funnel scale best while keeping ownership of the data and follow-up. Most growing teams combine both."
+      },
+      {
+        "question": "How many leads will $1,500/month buy?",
+        "answer": "At $25 per lead, roughly 60 leads — which at healthy booking (15%) and closing (20%) rates becomes about 1.8 clients, or roughly $833 in ad spend per client."
+      },
+      {
+        "question": "How fast should I respond to a new lead?",
+        "answer": "Within 5 minutes. Research shows contact odds collapse after that window. Automation should make the first response instant, every time."
+      },
+      {
+        "question": "Are portal leads worth it?",
+        "answer": "They can work as a top-up, but shared leads put you in a race against other agents and the portal owns the relationship. Your own funnel compounds instead."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Clever Zebo — Real Estate Meta Ads CPL Benchmark (WordStream/LocaliQ 2025)",
+        "url": "https://cleverzebo.com/benchmarks/real-estate/meta/"
+      },
+      {
+        "label": "WordStream/LocaliQ Facebook Ads Benchmarks 2025 (via MBAgency analysis)",
+        "url": "https://www.mbadv.agency/meta-ads/meta-ads-cost-budgeting-and-bidding"
+      },
+      {
+        "label": "Neodata — Speed-to-lead statistics: what the research says",
+        "url": "https://neodatagroup.ai/speed-to-lead-statistics/"
+      }
+    ],
+    "ctaHeading": "Your next client is one system away.",
+    "ctaText": "Book a free strategy call and we'll map your lead generation system: Meta ads, qualification funnel, instant follow-up and CRM pipeline — starting with a math check on your market."
+  },
+  {
     slug: "us-housing-market-2026",
     title: "US Housing Market 2026: Prices, Rates & the Realtor Playbook",
     metaDescription:

@@ -5,7 +5,7 @@ import { getPostBySlug } from "../../data/blog";
 const SLUGS = [
   "meta-ads-cost-per-lead-realtors-2026",
   "speed-to-lead-real-estate",
-  "us-housing-market-2026",
+  "real-estate-lead-generation-guide",
 ];
 
 export default function BlogGuides() {

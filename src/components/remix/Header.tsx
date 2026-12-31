@@ -38,6 +38,12 @@ export default function Header({ onContact }: { onContact: () => void }) {
 
   return (
     <header className="fixed inset-x-0 top-0 z-40 border-b border-black/10 bg-[#f8fafc]/90 backdrop-blur-xl">
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-[#0f172a] focus:px-4 focus:py-2 focus:text-sm focus:font-bold focus:text-white"
+      >
+        Skip to main content
+      </a>
       <div className="mx-auto flex h-[76px] max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-12">
         <a href={pathname === "/" ? "#home" : "/"} className="group flex items-center gap-2.5" aria-label="LuxScales home">
           <img src="/images/logo-nav.webp" alt="LuxScales" className="h-10 w-auto object-contain" />

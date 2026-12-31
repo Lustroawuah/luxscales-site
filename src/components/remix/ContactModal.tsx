@@ -99,9 +99,9 @@ export default function ContactModal({ open, onClose }: ContactModalProps) {
               <Field label="Phone number" name="phone" type="tel" placeholder="(555) 123-4567" />
               <Field label="Agency / brokerage" name="agency" placeholder="Your company" required />
               <Field label="City" name="city" placeholder="Your city" required />
-              <label>
+              <label htmlFor="contact-budget">
                 <span className="field-label">Monthly ad budget</span>
-                <select name="budget" className="field-input" defaultValue="">
+                <select id="contact-budget" name="budget" className="field-input" defaultValue="">
                   <option value="" disabled>Select a range</option>
                   <option>$1,500 – $2,500/mo</option>
                   <option>$2,500 – $5,000/mo</option>
@@ -110,13 +110,13 @@ export default function ContactModal({ open, onClose }: ContactModalProps) {
                   <option>Not sure yet</option>
                 </select>
               </label>
-              <label className="sm:col-span-2">
+              <label htmlFor="contact-message" className="sm:col-span-2">
                 <span className="field-label">What would you like to improve?</span>
-                <textarea name="message" rows={3} className="field-input resize-none" placeholder="More buyer leads, better listing appointments, a predictable pipeline…" />
+                <textarea id="contact-message" name="message" rows={3} className="field-input resize-none" placeholder="More buyer leads, better listing appointments, a predictable pipeline…" />
               </label>
             </div>
             {error && (
-              <p className="mt-4 rounded-xl border border-rose-200 bg-rose-50 px-4 py-2.5 text-center text-sm text-rose-600">
+              <p role="alert" className="mt-4 rounded-xl border border-rose-200 bg-rose-50 px-4 py-2.5 text-center text-sm text-rose-600">
                 Something went wrong sending your request. Please try again.
               </p>
             )}
@@ -138,14 +138,23 @@ export default function ContactModal({ open, onClose }: ContactModalProps) {
   );
 }
 
+const AUTOCOMPLETE: Record<string, string> = {
+  name: "name",
+  email: "email",
+  phone: "tel",
+  agency: "organization",
+  city: "address-level2",
+};
+
 function Field({ label, name, type = "text", placeholder, required = false }: { label: string; name: string; type?: string; placeholder: string; required?: boolean }) {
+  const id = `contact-${name}`;
   return (
-    <label>
+    <label htmlFor={id}>
       <span className="field-label">
         {label}
         {required && <span className="text-[#2563eb]"> *</span>}
       </span>
-      <input name={name} type={type} required={required} placeholder={placeholder} className="field-input" />
+      <input id={id} name={name} type={type} required={required} autoComplete={AUTOCOMPLETE[name] ?? "on"} placeholder={placeholder} className="field-input" />
     </label>
   );
 }

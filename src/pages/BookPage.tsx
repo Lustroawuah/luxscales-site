@@ -57,7 +57,7 @@ export default function BookPage() {
           </a>
         </div>
       </header>
-      <main className="mx-auto max-w-6xl px-5 py-12 sm:px-8 lg:py-16">
+      <main id="main-content" className="mx-auto max-w-6xl px-5 py-12 sm:px-8 lg:py-16">
         <div className="mx-auto mb-10 max-w-2xl text-center">
           <span className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#d4a853]/40 bg-[#fdf6e3] px-4 py-1.5 text-[11px] font-bold uppercase tracking-widest text-[#8a6d1f]">
             <Sparkles className="h-3.5 w-3.5 text-[#b8923f]" />

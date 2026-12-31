@@ -21,7 +21,7 @@ export default function LegalPage({ document }: { document: LegalDocument }) {
           </Link>
         </div>
       </header>
-      <main className="max-w-3xl mx-auto px-5 lg:px-8 py-12 lg:py-16">
+      <main id="main-content" className="max-w-3xl mx-auto px-5 lg:px-8 py-12 lg:py-16">
         <h1 className="font-serif text-4xl lg:text-5xl font-bold text-gray-900 mb-3 leading-tight">
           {document.title}
         </h1>

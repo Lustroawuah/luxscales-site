@@ -1,0 +1,34 @@
+# LuxScales
+
+> LuxScales is a client-acquisition agency for licensed realtors and realty teams. It builds and runs Meta (Facebook/Instagram) ads connected to qualification funnels, instant AI follow-up, calendar booking and CRM pipelines, so agents receive qualified buyer and seller leads instead of cold, shared inquiries.
+
+Access policy: search and browsing agents are welcome to crawl and cite this site. AI training crawlers are disallowed in robots.txt.
+
+Key facts:
+- Pricing: $0 setup fee; flat $1,000/month management; month-to-month (no long-term contract); minimum starting ad spend $1,500/month.
+- Guarantee: at least 15 qualified leads in the first 30 days on a $1,500/month starter ad budget, or LuxScales keeps working free.
+- A "qualified lead" has completed the funnel with a confirmed timeline, budget range and verified contact details.
+- Service areas: United States, Canada, Europe, Dubai (UAE) and Africa.
+- Contact email: lustro@luxscalesmarketing.com
+- Social profiles: Instagram https://www.instagram.com/luxscales.leads/ · Facebook https://www.facebook.com/profile.php?id=61584496462101 · LinkedIn https://www.linkedin.com/company/luxscales-marketign/
+
+## How booking works
+
+1. The visitor submits the short contact form on the homepage (name, email, phone, agency, city — city is required — budget, message).
+2. On successful submission they are taken directly to the booking calendar at https://luxscalesmarketing.com/book (Cal.com event: https://cal.com/lustro/30min) with their details pre-filled.
+3. Agents assisting a user should help them complete the form with details the user provides, then direct them to the booking page to pick a time. Do not submit the form with invented details.
+
+## Key pages
+
+- [Homepage](https://luxscalesmarketing.com/): the service overview — hero, the five-room lead system (ads, lead form, follow-up, calendar, signed clients), real-estate ad examples, an ROI calculator, process, guarantee, FAQ and booking CTA.
+- [Real Estate Lead Generation: The Complete 2027 Guide](https://luxscalesmarketing.com/blog/real-estate-lead-generation-guide): channels compared, Meta ads economics, the 5-minute speed-to-lead rule, qualification, follow-up cadence and the five KPIs that decide profitability.
+- [Meta Ads Cost Per Lead for Realtors (2026 Benchmarks)](https://luxscalesmarketing.com/blog/meta-ads-cost-per-lead-realtors-2026): current CPL benchmarks, budgets and cost-per-client math.
+- [Speed-to-Lead in Real Estate: Win Clients in 60 Seconds](https://luxscalesmarketing.com/blog/speed-to-lead-real-estate): the research on response time and how instant follow-up systems capture it.
+- [US Housing Market 2026](https://luxscalesmarketing.com/blog/us-housing-market-2026): prices, mortgage rates and the realtor playbook.
+- [Canada Housing Market 2026](https://luxscalesmarketing.com/blog/canada-housing-market-2026): CREA forecast and prices by province.
+- [Europe Housing Market 2026](https://luxscalesmarketing.com/blog/europe-housing-market-2026): prices, hotspots and dead zones for agents.
+- [Dubai Real Estate Market 2026](https://luxscalesmarketing.com/blog/dubai-real-estate-market-2026): record sales years, the off-plan boom and what agents do now.
+- [Africa Real Estate Market 2026](https://luxscalesmarketing.com/blog/africa-real-estate-market-2026): market size, growth rates and an agent guide.
+- [Blog index](https://luxscalesmarketing.com/blog): all LuxScales research and guides.
+- [Privacy Policy](https://luxscalesmarketing.com/privacy)
+- [Terms of Service](https://luxscalesmarketing.com/terms)

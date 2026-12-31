@@ -7,7 +7,7 @@ export default function Footer({ onContact }: { onContact: () => void }) {
       <div className="mx-auto max-w-[1344px]">
         <div className="grid gap-12 border-b border-black/15 pb-14 md:grid-cols-2 lg:grid-cols-[1.4fr_0.6fr_0.6fr_0.8fr]">
           <div>
-            <a href="#home" className="flex w-fit items-center gap-2.5">
+            <a href="#home" className="flex w-fit items-center gap-2.5" aria-label="LuxScales home">
               <img src="/images/logo-footer.webp" alt="LuxScales" className="h-11 w-auto object-contain" />
             </a>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-black/55">

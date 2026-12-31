@@ -10,6 +10,42 @@ import { useSeo } from "../hooks/useSeo";
 
 const SITE_URL = "https://luxscalesmarketing.com";
 
+// Renders **bold** and [label](url) markdown-lite inline in post copy.
+// LuxScales URLs become client-side router links; external URLs open in a new tab.
+function renderRich(text: string) {
+  const parts = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g).filter(Boolean);
+  return parts.map((part, i) => {
+    const bold = part.match(/^\*\*([^*]+)\*\*$/);
+    if (bold) {
+      return (
+        <strong key={i} className="font-semibold text-[#0f172a]">
+          {bold[1]}
+        </strong>
+      );
+    }
+    const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (link) {
+      const [, label, url] = link;
+      const cls =
+        "font-semibold text-[#2563eb] underline decoration-[#2563eb]/40 underline-offset-4 transition-colors hover:decoration-[#2563eb]";
+      if (url.startsWith("https://luxscalesmarketing.com")) {
+        const path = url.replace("https://luxscalesmarketing.com", "") || "/";
+        return (
+          <Link key={i} to={path} className={cls}>
+            {label}
+          </Link>
+        );
+      }
+      return (
+        <a key={i} href={url} target="_blank" rel="noopener" className={cls}>
+          {label}
+        </a>
+      );
+    }
+    return <span key={i}>{part}</span>;
+  });
+}
+
 export default function BlogPostPage() {
   const { slug } = useParams();
   const post = slug ? getPostBySlug(slug) : undefined;
@@ -105,7 +141,7 @@ export default function BlogPostPage() {
         />
       ))}
       <Header onContact={openContact} />
-      <main className="pb-24 pt-32 lg:pt-40">
+      <main id="main-content" className="pb-24 pt-32 lg:pt-40">
         <article className="mx-auto max-w-4xl px-5 sm:px-8">
           <nav aria-label="Breadcrumb" className="mb-8 flex flex-wrap items-center gap-1.5 text-sm text-black/50">
             <Link to="/" className="transition-colors hover:text-[#2563eb]">Home</Link>
@@ -157,7 +193,7 @@ export default function BlogPostPage() {
           <div className="mt-12 space-y-5">
             {post.intro.map((para, i) => (
               <p key={i} className="text-[17px] leading-[1.85] text-black/70 first:text-xl first:leading-[1.8] sm:text-lg">
-                {para}
+                {renderRich(para)}
               </p>
             ))}
           </div>
@@ -168,7 +204,7 @@ export default function BlogPostPage() {
               <div className="space-y-5">
                 {section.paragraphs.map((para, i) => (
                   <p key={i} className="text-[17px] leading-[1.85] text-black/70 sm:text-lg">
-                    {para}
+                    {renderRich(para)}
                   </p>
                 ))}
               </div>
@@ -179,7 +215,7 @@ export default function BlogPostPage() {
                       <span className="mt-0.5 flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-white text-[#2563eb] shadow-sm">
                         <Check className="h-3 w-3" strokeWidth={3} />
                       </span>
-                      <span>{b}</span>
+                      <span>{renderRich(b)}</span>
                     </li>
                   ))}
                 </ul>

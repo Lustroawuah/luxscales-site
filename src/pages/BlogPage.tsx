@@ -52,7 +52,7 @@ export default function BlogPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(blogLd).replace(/</g, "\\u003c") }}
       />
       <Header onContact={openContact} />
-      <main className="pb-24 pt-32 lg:pt-40">
+      <main id="main-content" className="pb-24 pt-32 lg:pt-40">
         <div className="mx-auto max-w-[1344px] px-5 sm:px-8 lg:px-12">
           <Reveal>
             <p className="section-label">

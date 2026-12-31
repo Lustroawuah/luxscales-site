@@ -38,7 +38,7 @@ export default function HomePage() {
     <div className="min-h-screen bg-[#f8fafc] text-[#0f172a] selection:bg-[#d4a853] selection:text-[#172554]">
       <Header onContact={openContact} />
 
-      <main>
+      <main id="main-content">
         <Hero onContact={openContact} />
 
         <section className="border-y border-black/10 bg-[#eff6ff]">
